@@ -1,5 +1,3 @@
-# Version 1 Issue Summary
-
 Version 1 is riddled with bad practices and bugs, most of which stem from it being my first implementation of a project like this.
 The current version doesn't make use of **_React routing_**, is inefficient with it's **_request usage_**, and **_manages state_** in a very poor fashion.
 
